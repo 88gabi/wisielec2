@@ -8,7 +8,7 @@ const app = express();
 app.set("view engine", "ejs");
 app.use(express.static("public"));
 app.use(express.urlencoded());
-app.get("/", (req, res) => {
+app.get("/", (req, res) => {  
     
   res.render("kategorie", {
     title: "Kategorie wisielca",
